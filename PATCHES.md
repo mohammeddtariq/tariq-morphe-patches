@@ -1,16 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.1** (`dev`) · **3 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.2** (`dev`) · **3 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
 ## MT Capsule (com.pryshedko.mtisland)
 
-**Supported versions:** `20.4`
+**Supported versions:** `20.4` `20.5`
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Unlocks the Pro version without a purchase. |
+| **Unlock Pro** | Unlocks the Pro features. |
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Unlocks the local Pro features without a pass. |
+| **Unlock Pro** | Unlocks the Pro features. |
 
 ---
 
@@ -30,6 +30,6 @@
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Unlocks the Pro features and all themes without a purchase. |
+| **Unlock Pro** | Unlocks the Pro features and all themes. |
 
 ---

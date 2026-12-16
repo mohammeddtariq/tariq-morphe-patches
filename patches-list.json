@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.0.0-dev.1",
+  "version": "1.0.0-dev.2",
   "patches": [
     {
       "name": "Unlock Pro",
-      "description": "Unlocks the Pro version without a purchase.",
+      "description": "Unlocks the Pro features.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -12,13 +12,20 @@
           "packageName": "com.pryshedko.mtisland",
           "name": "MT Capsule",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "XAPK",
           "appIconColor": "#212121",
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
               "version": "20.4",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": "20.5",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
@@ -31,7 +38,7 @@
     },
     {
       "name": "Unlock Pro",
-      "description": "Unlocks the local Pro features without a pass.",
+      "description": "Unlocks the Pro features.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -58,7 +65,7 @@
     },
     {
       "name": "Unlock Pro",
-      "description": "Unlocks the Pro features and all themes without a purchase.",
+      "description": "Unlocks the Pro features and all themes.",
       "default": true,
       "category": null,
       "compatiblePackages": [

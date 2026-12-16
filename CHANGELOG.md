@@ -1,3 +1,9 @@
+## [1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* bypass Play license check and fix MT Capsule XAPK support ([eaac33c](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/eaac33c1c5c5aa4f91c9ed101753d65c9303af11))
+
 ## 1.0.0-dev.1 (2026-12-16)
 
 ### ✨ New Features
