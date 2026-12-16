@@ -41,9 +41,9 @@ If you want development builds, enable **pre-releases** for this source in Morph
 
 > - **Not affiliated with the Morphe project or any app developer.** References to Morphe are
 >   descriptive compatibility references only. See [NOTICE](NOTICE).
-> - **No modified APKs are distributed here.** You must obtain your own copy of each app and patch it yourself.
-> - **Use at your own risk.** I am not responsible for account bans, data loss, device issues, or
->   any pre-patched / modified APKs that other people distribute.
+> - **No modified APKs are distributed here.** You must obtain your own copy of each app and patch it.
+> - **Use at your own risk.** The author is not responsible for account bans, data loss, device issues, or
+>   any pre-patched / modified APKs that other people distribute, it is always recommended to patch your apps by yourself.
 
 ## `05` License & credits
 
