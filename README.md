@@ -48,29 +48,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
 > - **Use at your own risk.** I am not responsible for account bans, data loss, device issues, or
 >   any pre-patched / modified APKs that other people distribute.
 
-## `05` Build from source
-
-**Requirements:** JDK 21+ and the Android SDK.
-
-```bash
-./gradlew buildAndroid
-```
-
-The patch bundle is written to `patches/build/libs/patches-*.mpp`. Load it in
-[Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager like any other
-patch bundle and apply it to your own copy of an app.
-
-Useful commands:
-
-```bash
-./gradlew generatePatchesList   # regenerate patches-list.json + PATCHES.md
-./gradlew check                 # API compatibility checks
-```
-
-See the [Morphe patcher documentation](https://github.com/MorpheApp/morphe-patcher/blob/main/docs/1_patcher_intro.md)
-for patch development details.
-
-## `07` License & credits
+## `05` License & credits
 
 - **Tariq's Morphe Patches** are licensed under the
   [GNU General Public License v3.0](LICENSE).
