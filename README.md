@@ -8,9 +8,9 @@
 
 </div>
 
-## `01` // Overview
+## `01` Overview
 
-## `02` // Supported apps
+## `02` Supported apps
 
 <!-- PATCHES_START -->
 > **[v1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
@@ -22,7 +22,7 @@
 | 3 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
 <!-- PATCHES_END -->
 
-## `03` // Install
+## `03` Install
 
 1. Open Morphe Manager and add this repository as a patch source:
 
@@ -40,7 +40,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
    Stable releases are published from `main`.
 
 
-## `04` // Disclaimer
+## `04` Disclaimer
 
 > - **Not affiliated with the Morphe project or any app developer.** References to Morphe are
 >   descriptive compatibility references only. See [NOTICE](NOTICE).
@@ -48,7 +48,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
 > - **Use at your own risk.** I am not responsible for account bans, data loss, device issues, or
 >   any pre-patched / modified APKs that other people distribute.
 
-## `06` // Build from source
+## `06` Build from source
 
 **Requirements:** JDK 21+ and the Android SDK.
 
@@ -70,7 +70,7 @@ Useful commands:
 See the [Morphe patcher documentation](https://github.com/MorpheApp/morphe-patcher/blob/main/docs/1_patcher_intro.md)
 for patch development details.
 
-## `07` // License & credits
+## `07` License & credits
 
 - **Tariq's Morphe Patches** are licensed under the
   [GNU General Public License v3.0](LICENSE).
