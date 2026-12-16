@@ -1,40 +1,30 @@
-# Tariq's Morphe Patches
+<div align="center">
 
-Custom patches for the [Morphe](https://morphe.software) patch framework.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:00e5ff&height=190&section=header&text=Tariq%27s%20Morphe%20Patches&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Local%20Pro%20unlocks%20for%20apps%20I%20use&descSize=16&descAlignY=58" width="100%" alt="Tariq's Morphe Patches" />
 
-## About
+[![Release](https://img.shields.io/github/v/release/mohammeddtariq/tariq-morphe-patches?include_prereleases&style=for-the-badge&label=release&color=00E5FF&labelColor=0D1117)](https://github.com/mohammeddtariq/tariq-morphe-patches/releases)
+[![Morphe](https://img.shields.io/badge/framework-Morphe-7C3AED?style=for-the-badge&labelColor=0D1117)](https://morphe.software)
+[![License](https://img.shields.io/badge/license-GPL--3.0-3FB950?style=for-the-badge&labelColor=0D1117)](LICENSE)
+[![Apps](https://img.shields.io/badge/apps-3-FF7B72?style=for-the-badge&labelColor=0D1117)](#supported-apps)
 
-This repository contains a small set of patches that unlock the local Pro features of a few
-apps. The patches are written against the exact app versions listed below, and they only change
-code that runs on your own device.
+```text
+[ tariq@morphe ] $ ./patch --scope local --mode pro-unlock
+[ tariq@morphe ] $ _
+```
 
-### Disclaimer
+</div>
 
-- **Not affiliated with the Morphe project.** This is an independent, personal patch
-  repository that is compatible with the Morphe patch framework. It is not authored,
-  endorsed or supported by the Morphe project.
-- **Educational purposes only.** These patches exist to learn how Android apps gate features and
-  how bytecode patches work.
-- **No modified APKs are distributed here.** This repository contains patch code only. There are
-  no APK, XAPK or APKM files, and no patched builds of any app.
-- **You need your own copy of each app.** Get the apps from the store or from a mirror, apply the
-  patches locally with Morphe, and keep the result for your own use.
-- **Only local features are unlocked.** Purchases, servers, accounts and any content that is
-  checked remotely are not affected. Features that need a working server-side entitlement will
-  keep failing even with the patch applied.
-- **Support the developers.** If you use an app regularly, buy the Pro version. These patches are
-  not a replacement for paying for software you rely on.
+## `01` // Overview
 
-### How to use these patches
+A small, focused collection of custom bytecode patches for the [Morphe](https://morphe.software)
+patch framework. Each patch unlocks the **local Pro features** of an app and bypasses the
+Google Play license check (PairIP) so a re-signed build launches normally.
 
-Click the button below, or manually add this repository URL to Morphe Manager:
-`https://github.com/mohammeddtariq/tariq-morphe-patches`
+- Patch code only — no modified APKs are hosted or distributed here.
+- Pinned to exact app versions; see the supported apps table below.
+- Server-side features, accounts and remote entitlements are not touched.
 
-<a href="https://morphe.software/add-source?github=mohammeddtariq/tariq-morphe-patches">
-  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
-</a>
-
-## Patches list
+## `02` // Supported apps
 
 <!-- PATCHES_START -->
 > **[v1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
@@ -46,33 +36,90 @@ Click the button below, or manually add this repository URL to Morphe Manager:
 | 3 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
 <!-- PATCHES_END -->
 
-## Building locally
+> [!TIP]
+> The apps above show up **automatically** in Morphe Manager, even if they are not installed on
+> your device. Don't have the APK? Select the app, choose **Yes, help me find an APK**, and
+> Morphe will point you to the exact required version (APKMirror / Uptodown).
 
-Requirements:
+## `03` // Install
 
-- JDK 21 or newer
-- Android SDK (the Gradle build downloads the required dependencies)
+1. Open Morphe Manager and add this repository as a patch source:
 
-Build the patches file:
+   ```text
+   https://github.com/mohammeddtariq/tariq-morphe-patches
+   ```
+
+   Or tap the button below:
+
+   <a href="https://morphe.software/add-source?github=mohammeddtariq/tariq-morphe-patches">
+     <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="44">
+   </a>
+
+2. Pick an app from the list and let Morphe download the required original APK — or supply your
+   own unmodified copy of the supported version.
+3. Apply the **Unlock Pro** patch, let Morphe build the patched APK locally, and install it.
+4. If you want development builds, enable **pre-releases** for this source in Morphe Manager.
+   Stable releases are published from `main`.
+
+> [!NOTE]
+> Patching re-signs the APK with a different certificate. If the patched app keeps the original
+> package name, Android may ask you to uninstall the stock app first (which erases its data).
+
+## `04` // What gets patched
+
+| Layer | What the patch does |
+|---|---|
+| **PairIP license check** | Makes `LicenseClient.checkLicense` return immediately so the re-signed build does not show the "Get this app from Play" screen. |
+| **Pro / Pass state** | Forces the local subscription / Pro state checks to report active, unlocking the in-app Pro features and themes. |
+| **What is NOT touched** | No network traffic, accounts, servers or remote feature flags are modified. Anything verified server-side still needs a real entitlement. |
+
+## `05` // Disclaimer
+
+> [!WARNING]
+> **Educational purposes only.** This project exists to learn how Android apps gate features and
+> how bytecode patches work with Morphe.
+>
+> - **Not affiliated with the Morphe project or any app developer.** References to Morphe are
+>   descriptive compatibility references only. See [NOTICE](NOTICE).
+> - **No modified APKs are distributed here.** This repository contains patch code only. You
+>   must obtain your own copy of each app and patch it yourself.
+> - **Use at your own risk.** I am not responsible for account bans, data loss, device issues, or
+>   any pre-patched / modified APKs that other people distribute.
+> - **Support the developers.** Only local features are unlocked; remote services may still
+>   require a real subscription. If you rely on an app, buy the Pro version.
+
+## `06` // Build from source
+
+**Requirements:** JDK 21+ and the Android SDK.
 
 ```bash
 ./gradlew buildAndroid
 ```
 
-The built `.mpp` file is written to `patches/build/libs/patches-*.mpp`. Load it in
-[Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) like any other patch bundle and
-apply it to your own copy of an app.
+The patch bundle is written to `patches/build/libs/patches-*.mpp`. Load it in
+[Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager like any other
+patch bundle and apply it to your own copy of an app.
+
+Useful commands:
+
+```bash
+./gradlew generatePatchesList   # regenerate patches-list.json + PATCHES.md
+./gradlew check                 # API compatibility checks
+```
 
 See the [Morphe patcher documentation](https://github.com/MorpheApp/morphe-patcher/blob/main/docs/1_patcher_intro.md)
-for more information about how patches are written.
+for patch development details.
 
-### Repository conventions
+### Workflow
 
-- All development happens on the `dev` branch. Merges to `main` are for stable releases.
-- Commit messages follow the semantic style: `feat:`, `fix:` or `chore:`.
-- Generated files (`PATCHES.md`, `CHANGELOG.md`, `patches-list.json`, ...) are created by the
-  release workflow and must not be edited or committed by hand.
+- All development happens on `dev`; stable releases come from `main`.
+- Commits follow semantic style (`feat:`, `fix:`, `chore:`).
+- Generated release files (`PATCHES.md`, `CHANGELOG.md`, `patches-list.json`,
+  `patches-bundle.json`) are maintained by the release workflow — don't edit them by hand.
 
-## License
+## `07` // License & credits
 
-Tariq's Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE).
+- **Tariq's Morphe Patches** are licensed under the
+  [GNU General Public License v3.0](LICENSE).
+- **Morphe** is a separate open-source project; this repository is an independent patch
+  collection built to work with it. See [NOTICE](NOTICE) for the project name rules.
