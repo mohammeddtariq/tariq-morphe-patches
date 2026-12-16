@@ -14,6 +14,16 @@
 
 ---
 
+## P1T (com.p1t.app)
+
+**Supported versions:** `2.0.7`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Forces the premium flag to true so all Pro widgets and features are unlocked. |
+
+---
+
 ## Pitwall (com.pitwallf1.app)
 
 **Supported versions:** `2.0.48`
@@ -31,15 +41,5 @@
 | Patch | Details |
 |---|---|
 | **Unlock Pro** | Unlocks the Pro features and all themes. |
-
----
-
-## P1T (com.p1t.app)
-
-**Supported versions:** `2.0.7`
-
-| Patch | Details |
-|---|---|
-| **Unlock Pro** | Forces the premium flag to true so all Pro widgets and features are unlocked. |
 
 ---
