@@ -12,9 +12,6 @@
 
 ## `02` Supported apps
 
-<!-- PATCHES_START -->
-> **[v1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
-
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | 1 | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
