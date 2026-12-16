@@ -15,7 +15,7 @@
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | 1 | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
-| 2 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
+| 2 | [**P1T**](PATCHES.md#p1t-comp1tapp) | 1 | `2.0.7` | [`com.p1t.app`](https://play.google.com/store/apps/details?id=com.p1t.app) |
 | 3 | [**Pitwall**](PATCHES.md#pitwall-compitwallf1app) | 1 | `2.0.48` | [`com.pitwallf1.app`](https://play.google.com/store/apps/details?id=com.pitwallf1.app) |
 | 4 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
 <!-- PATCHES_END -->
