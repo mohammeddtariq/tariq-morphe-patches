@@ -36,10 +36,7 @@
      <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="44">
    </a>
 
-2. Pick an app from the list and let Morphe download the required original APK — or supply your
-   own unmodified copy of the supported version.
-3. Apply the **Unlock Pro** patch, let Morphe build the patched APK locally, and install it.
-4. If you want development builds, enable **pre-releases** for this source in Morphe Manager.
+If you want development builds, enable **pre-releases** for this source in Morphe Manager.
    Stable releases are published from `main`.
 
 
