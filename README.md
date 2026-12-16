@@ -37,16 +37,13 @@ Click the button below, or manually add this repository URL to Morphe Manager:
 ## Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/mohammeddtariq/tariq-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| App | Package | Version | Patch | Description |
+| # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| MT Capsule | `com.pryshedko.mtisland` | 20.4 | Unlock Pro | Unlocks the Pro version without a purchase. |
-| Pitwall | `com.pitwallf1.app` | 2.0.48 | Unlock Pro | Unlocks the local Pro features without a pass. |
-| Sensu | `com.piyush.pie` | 0.1.3 | Unlock Pro | Unlocks the Pro features and all themes without a purchase. |
-
-Only the exact versions in the table were verified. Pitwall and Sensu are distributed as XAPK
-files, MT Capsule as a single APK.
-
+| 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | 1 | `20.4` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
+| 2 | [**Pitwall**](PATCHES.md#pitwall-compitwallf1app) | 1 | `2.0.48` | [`com.pitwallf1.app`](https://play.google.com/store/apps/details?id=com.pitwallf1.app) |
+| 3 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
 <!-- PATCHES_END -->
 
 ## Building locally
