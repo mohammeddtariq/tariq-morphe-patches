@@ -1,3 +1,10 @@
+## [1.0.0-dev.3](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)
+
+### ✨ New Features
+
+* add P1T (com.p1t.app) v2.0.7 to supported apps table ([4aec35d](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/4aec35d1a33748621a326ecc08ad6410742698a4))
+* add P1T (com.p1t.app) v2.0.7 Unlock Pro patch ([eb98172](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/eb981721af185ec1af4bd98c42324dada08824a8))
+
 ## [1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-16)
 
 ### 🐛 Bug Fixes
