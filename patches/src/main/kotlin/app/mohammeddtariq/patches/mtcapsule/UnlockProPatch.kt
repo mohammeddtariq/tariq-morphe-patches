@@ -7,7 +7,9 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.findInstructionIndicesReversed
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import app.mohammeddtariq.patches.shared.Constants
+import app.mohammeddtariq.patches.shared.LicenseCheckFingerprint
 import app.morphe.patcher.util.returnBoxedBooleanEarly
+import app.morphe.patcher.util.returnEarly
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 
@@ -24,12 +26,15 @@ private val BOX_BOOLEAN_FILTER = methodCall(
 @Suppress("unused")
 val unlockProPatch = patch(
     name = "Unlock Pro",
-    description = "Unlocks the Pro version without a purchase.",
+    description = "Unlocks the Pro features.",
     default = true,
 ) {
     compatibleWith(Constants.MT_CAPSULE)
 
     execute {
+        // Skip the Play license check so the patched APK does not show the Play Store screen.
+        LicenseCheckFingerprint.method.returnEarly()
+
         // Screens that read the stored marker once.
         ProStateCheckFingerprint.method.returnBoxedBooleanEarly(true)
 

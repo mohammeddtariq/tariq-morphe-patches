@@ -8,11 +8,12 @@ object Constants {
     val MT_CAPSULE = Compatibility(
         name = "MT Capsule",
         packageName = "com.pryshedko.mtisland",
-        // Published as a single APK.
-        apkFileType = ApkFileType.APK,
+        // Published as an XAPK with split configuration APKs.
+        apkFileType = ApkFileType.XAPK,
         appIconColor = 0x212121,
         targets = listOf(
             AppTarget(version = "20.4", minSdk = 32),
+            AppTarget(version = "20.5", minSdk = 32),
         ),
     )
 
