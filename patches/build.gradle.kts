@@ -13,14 +13,13 @@ plugins {
 group = "app.mohammeddtariq"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "Tariqs Morphe Patches"
-        description = "Patches for apps I like"
+        name = "Tariq's Morphe Patches"
+        description = "Patches that unlock local Pro features in apps I use."
         source = "https://github.com/mohammeddtariq/tariq-morphe-patches"
         author = "mohammeddtariq"
-        contact = "na"
-        website = "na"
+        contact = "https://github.com/mohammeddtariq/tariq-morphe-patches/issues"
+        website = "https://github.com/mohammeddtariq/tariq-morphe-patches"
         license = "GPLv3"
     }
 }
