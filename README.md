@@ -52,5 +52,5 @@ If you want development builds, enable **pre-releases** for this source in Morph
 
 - **Tariq's Morphe Patches** are licensed under the
   [GNU General Public License v3.0](LICENSE).
-- **Morphe** is a separate open-source project; this repository is an independent patch
+- **Morphe** is a separate open-source project; this repository is an independent third-party patch
   collection built to work with it. See [NOTICE](NOTICE) for the project name rules.
