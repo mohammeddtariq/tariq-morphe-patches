@@ -48,7 +48,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
 > - **Use at your own risk.** I am not responsible for account bans, data loss, device issues, or
 >   any pre-patched / modified APKs that other people distribute.
 
-## `06` Build from source
+## `05` Build from source
 
 **Requirements:** JDK 21+ and the Android SDK.
 
