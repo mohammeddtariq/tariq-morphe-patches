@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T14:03:29",
-  "description": "## [1.0.0-dev.2](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-16)\n\n### 🐛 Bug Fixes\n\n* bypass Play license check and fix MT Capsule XAPK support ([eaac33c](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/eaac33c1c5c5aa4f91c9ed101753d65c9303af11))",
-  "download_url": "https://github.com/mohammeddtariq/tariq-morphe-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
+  "created_at": "2026-12-16T20:39:38",
+  "description": "## [1.0.0-dev.3](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)\n\n### ✨ New Features\n\n* add P1T (com.p1t.app) v2.0.7 to supported apps table ([4aec35d](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/4aec35d1a33748621a326ecc08ad6410742698a4))\n* add P1T (com.p1t.app) v2.0.7 Unlock Pro patch ([eb98172](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/eb981721af185ec1af4bd98c42324dada08824a8))",
+  "download_url": "https://github.com/mohammeddtariq/tariq-morphe-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.2"
+  "version": "1.0.0-dev.3"
 }
