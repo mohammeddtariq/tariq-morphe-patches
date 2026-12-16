@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:00e5ff&height=190&section=header&text=Tariq%27s%20Morphe%20Patches&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Local%20Pro%20unlocks%20for%20apps%20I%20use&descSize=16&descAlignY=58" width="100%" alt="Tariq's Morphe Patches" />
-
 [![Release](https://img.shields.io/github/v/release/mohammeddtariq/tariq-morphe-patches?include_prereleases&style=for-the-badge&label=release&color=00E5FF&labelColor=0D1117)](https://github.com/mohammeddtariq/tariq-morphe-patches/releases)
 [![Morphe](https://img.shields.io/badge/framework-Morphe-7C3AED?style=for-the-badge&labelColor=0D1117)](https://morphe.software)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3FB950?style=for-the-badge&labelColor=0D1117)](LICENSE)
