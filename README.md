@@ -24,7 +24,7 @@
 
 ## `03` Install
 
-1. Open Morphe Manager and add this repository as a patch source:
+Open Morphe Manager and add this repository as a patch source:
 
    ```text
    https://github.com/mohammeddtariq/tariq-morphe-patches
