@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T20:39:38",
-  "description": "## [1.0.0-dev.3](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)\n\n### ✨ New Features\n\n* add P1T (com.p1t.app) v2.0.7 to supported apps table ([4aec35d](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/4aec35d1a33748621a326ecc08ad6410742698a4))\n* add P1T (com.p1t.app) v2.0.7 Unlock Pro patch ([eb98172](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/eb981721af185ec1af4bd98c42324dada08824a8))",
-  "download_url": "https://github.com/mohammeddtariq/tariq-morphe-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
+  "created_at": "2026-12-18T01:14:18",
+  "description": "## [1.0.0-dev.4](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-18)\n\n### ✨ New Features\n\n* add Volv 3.9.32 Pro and notification patches ([84c1c9e](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/84c1c9e70dad76ee6775179cdfc3388b8d5292df))\n\n### 🐛 Bug Fixes\n\n* bypass P1T Play license check and keep README untouched on release ([6b3c1ee](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/6b3c1eeea642b6ed26c13a7338c8c85e115b1760))",
+  "download_url": "https://github.com/mohammeddtariq/tariq-morphe-patches/releases/download/v1.0.0-dev.4/patches-1.0.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.3"
+  "version": "1.0.0-dev.4"
 }
