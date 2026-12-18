@@ -49,4 +49,15 @@ object Constants {
             AppTarget(version = "2.0.7", minSdk = 24),
         ),
     )
+
+    val VOLV = Compatibility(
+        name = "Volv",
+        packageName = "com.volvmedia.volvapp",
+        // Published as an XAPK with split configuration APKs.
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x023248,
+        targets = listOf(
+            AppTarget(version = "3.9.32", minSdk = 24),
+        ),
+    )
 }
