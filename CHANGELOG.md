@@ -1,3 +1,9 @@
+## [1.0.0-dev.5](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-18)
+
+### 🐛 Bug Fixes
+
+* **p1t:** force Flutter SubscriptionService premium state ([d49d3de](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/d49d3dec3a84b592071b18aaffc6437ec437fdf8))
+
 ## [1.0.0-dev.4](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-18)
 
 ### ✨ New Features
