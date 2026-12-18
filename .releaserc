@@ -59,7 +59,6 @@
           "CHANGELOG.md",
           "gradle.properties",
           "patches-list.json",
-          "README.md",
           "PATCHES.md"
         ],
         "message": "chore: Release v${nextRelease.version} [skip ci]\n\n${nextRelease.notes}"
