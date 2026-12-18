@@ -1,3 +1,13 @@
+## [1.0.0-dev.4](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-18)
+
+### ✨ New Features
+
+* add Volv 3.9.32 Pro and notification patches ([84c1c9e](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/84c1c9e70dad76ee6775179cdfc3388b8d5292df))
+
+### 🐛 Bug Fixes
+
+* bypass P1T Play license check and keep README untouched on release ([6b3c1ee](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/6b3c1eeea642b6ed26c13a7338c8c85e115b1760))
+
 ## [1.0.0-dev.3](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-16)
 
 ### ✨ New Features

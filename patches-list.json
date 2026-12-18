@@ -1,7 +1,34 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.0.0-dev.3",
+  "version": "1.0.0-dev.4",
   "patches": [
+    {
+      "name": "Fix Notifications",
+      "description": "Makes push notifications arrive when enabled.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.volvmedia.volvapp",
+          "name": "Volv",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#023248",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.9.32",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Unlock Pro",
       "description": "Unlocks the Pro features.",
@@ -38,7 +65,7 @@
     },
     {
       "name": "Unlock Pro",
-      "description": "Forces the premium flag to true so all Pro widgets and features are unlocked.",
+      "description": "Unlocks the Pro features.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -110,6 +137,33 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro",
+      "description": "Unlocks the Pro features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.volvmedia.volvapp",
+          "name": "Volv",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#023248",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.9.32",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]

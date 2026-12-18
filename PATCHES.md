@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.3** (`dev`) · **4 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.4** (`dev`) · **6 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Forces the premium flag to true so all Pro widgets and features are unlocked. |
+| **Unlock Pro** | Unlocks the Pro features. |
 
 ---
 
@@ -41,5 +41,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock Pro** | Unlocks the Pro features and all themes. |
+
+---
+
+## Volv (com.volvmedia.volvapp)
+
+**Supported versions:** `3.9.32`
+
+| Patch | Details |
+|---|---|
+| **Fix Notifications** | Makes push notifications arrive when enabled. |
+| **Unlock Pro** | Unlocks the Pro features. |
 
 ---
