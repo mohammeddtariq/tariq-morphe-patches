@@ -1,3 +1,9 @@
+## [1.0.0-dev.6](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **volv:** stop silently dropping push notifications ([6d39f2e](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/6d39f2e57012b7f471b182dec57419ec66941ea9))
+
 ## [1.0.0-dev.5](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-18)
 
 ### 🐛 Bug Fixes
