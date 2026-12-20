@@ -19,6 +19,15 @@ val fixNotificationsPatch = patch(
 
         // Use the same channel the app creates for article notifications.
         DefaultPushChannelFingerprint.method.returnEarly("volv_app_notification")
+
+        // Do not skip a push just because its channel check looks disabled.
+        ChannelEnabledFingerprint.method.returnEarly(true)
+
+        // Do not skip a push that reuses a recently seen push id.
+        DuplicatePushFingerprint.method.returnEarly(false)
+
+        // Give each push its own notification id instead of replacing a shared one.
+        CollapseKeyFingerprint.method.returnEarly(null as Void?)
     }
 }
 
