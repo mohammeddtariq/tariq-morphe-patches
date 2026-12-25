@@ -17,7 +17,7 @@ just open an issue.
 
 ## `01` Supported apps
 
-| # | App | Patches | Version | Package |
+| # | App | Patches | Version | Package Name |
 |---|---|---|---|---|
 | 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | <details><summary>1 patch</summary>Unlock Pro</details> | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
 | 2 | [**P1T**](PATCHES.md#p1t-comp1tapp) | <details><summary>1 patch</summary>Unlock Pro</details> | `2.0.7` | [`com.p1t.app`](https://play.google.com/store/apps/details?id=com.p1t.app) |
