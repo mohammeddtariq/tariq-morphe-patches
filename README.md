@@ -10,10 +10,8 @@
 
 ## `01` Overview
 
-**Tariq's Morphe Patches** is a small collection of Morphe patches that unlock Pro
-features and fix annoying issues in the apps I use every day.
-
-**Suggested title:** Tariq's Morphe Patches — Pro unlocks and everyday fixes
+**Tariq's Morphe Patches**
+A collection of patches for apps I use every day.
 
 Have an app or a patch you want to see here? App and patch requests are always welcome —
 just open an issue.
