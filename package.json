@@ -1,4 +1,6 @@
 {
+  "name": "tariq-morphe-patches",
+  "private": true,
   "devDependencies": {
     "@MorpheApp/changelog": "git+https://github.com/MorpheApp/changelog.git#bundle",
     "@semantic-release/exec": "^7.1.0",

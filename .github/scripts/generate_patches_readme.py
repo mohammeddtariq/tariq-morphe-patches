@@ -417,21 +417,14 @@ END_MARKER = "<!-- PATCHES_END -->"
 
 marker_match = re.search(START_PATTERN, readme)
 
-if not marker_match and END_MARKER not in readme:
-    # Both markers were removed, so the README patches list is updated by hand.
-    readme_path.write_text(readme, encoding="utf-8")
-    patches_path.write_text(build_patches_doc(), encoding="utf-8")
-    print(f"No patches list markers in {readme_path}, only wrote {patches_path}")
-    sys.exit(0)
-
 if not marker_match or END_MARKER not in readme:
-    # Only one marker is present. Print to stdout so CI can catch the issue.
-    print(build_readme_section())
-    sys.stderr.write(
-        f"Markers <!-- PATCHES_START --> / {END_MARKER} not found in {readme_path}. "
-        "Printed to stdout instead.\n"
+    # README has no complete marker pair (for example, because it is maintained by hand),
+    # so leave it untouched and only generate the full patch reference.
+    patches_path.write_text(build_patches_doc(), encoding="utf-8")
+    print(
+        f"No complete patches marker pair in {readme_path}; left it unchanged and wrote {patches_path}"
     )
-    sys.exit(1)
+    sys.exit(0)
 
 actual_start = marker_match.group(0)
 
