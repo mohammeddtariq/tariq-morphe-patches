@@ -15,9 +15,9 @@ A collection of patches for apps I use every day.
 Have an app or a patch you want to see here? App and patch requests are always welcome —
 just open an issue.
 
-## `02` Supported apps
+## `01` Supported apps
 
-| # | App | Patches | Version | Package |
+| # | App | Patches | Version | Package Name |
 |---|---|---|---|---|
 | 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | <details><summary>1 patch</summary>Unlock Pro</details> | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
 | 2 | [**P1T**](PATCHES.md#p1t-comp1tapp) | <details><summary>1 patch</summary>Unlock Pro</details> | `2.0.7` | [`com.p1t.app`](https://play.google.com/store/apps/details?id=com.p1t.app) |
@@ -26,7 +26,7 @@ just open an issue.
 | 5 | [**Volv**](PATCHES.md#volv-comvolvmediavolvapp) | <details><summary>2 patches</summary>Fix Notifications<br>Unlock Pro</details> | `3.9.32` | [`com.volvmedia.volvapp`](https://play.google.com/store/apps/details?id=com.volvmedia.volvapp) |
 <!-- PATCHES_END -->
 
-## `03` Install
+## `02` Install
 
 Open Morphe Manager and add this repository as a patch source:
 
@@ -44,7 +44,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
    Stable releases are published from `main`.
 
 
-## `04` Disclaimer
+## `03` Disclaimer
 
 > - **Not affiliated with the Morphe project or any app developer.** References to Morphe are
 >   descriptive compatibility references only. See [NOTICE](NOTICE).
@@ -52,7 +52,7 @@ If you want development builds, enable **pre-releases** for this source in Morph
 > - **Use at your own risk.** The author is not responsible for account bans, data loss, device issues, or
 >   any pre-patched / modified APKs that other people distribute, it is always recommended to patch your apps by yourself.
 
-## `05` License & credits
+## `04` License & credits
 
 - **Tariq's Morphe Patches** are licensed under the
   [GNU General Public License v3.0](LICENSE).
