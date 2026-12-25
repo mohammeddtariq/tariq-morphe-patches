@@ -8,9 +8,8 @@
 
 </div>
 
-## `01` Overview
+## `Tariq's Morphe Patches`
 
-**Tariq's Morphe Patches**
 A collection of patches for apps I use every day.
 
 Have an app or a patch you want to see here? App and patch requests are always welcome —
