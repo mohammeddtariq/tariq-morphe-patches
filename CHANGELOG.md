@@ -1,3 +1,9 @@
+## [1.0.0-dev.7](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **p1t:** restore data loading with development Firebase project ([0ec81e1](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/0ec81e164e3a927909762e84ce59774d74a71ff1))
+
 ## [1.0.0-dev.6](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-20)
 
 ### 🐛 Bug Fixes
