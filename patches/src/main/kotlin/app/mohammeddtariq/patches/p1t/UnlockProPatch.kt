@@ -67,6 +67,35 @@ private val DART_PATCHES = listOf(
         original = bytes(0x60, 0x07, 0x20, 0x37), // tbnz w0, #4, free log
         replacement = bytes(0x3B, 0x00, 0x00, 0x14), // b free log
     ),
+    DartPatch(
+        // EnvConfig.isDevelopment() returns false. Return true so the background
+        // messaging isolate and DefaultFirebaseOptions pick the development project too.
+        name = "EnvConfig.isDevelopment",
+        signatureOffset = 0x6EA388,
+        signature = bytes(
+            0xE0, 0x94, 0x18, 0x94, // bl InitLateStaticField
+            0xC0, 0xC2, 0x00, 0x91, // add x0, NULL, #0x30 (false)
+        ),
+        patchOffset = 0x6EA38C,
+        original = bytes(0xC0, 0xC2, 0x00, 0x91),
+        replacement = bytes(0xC0, 0x82, 0x00, 0x91), // add x0, NULL, #0x20 (true)
+    ),
+    DartPatch(
+        // main() initializes Firebase with the production FirebaseOptions object directly.
+        // Point that load at the development object instead. Production Firestore requires
+        // App Check, and a re-signed APK cannot pass Play Integrity, so production data
+        // never loads. The development project (p1t-app-dev) serves the same public
+        // Firestore data without App Check.
+        name = "main FirebaseOptions",
+        signatureOffset = 0xD156D4,
+        signature = bytes(
+            0x61, 0x23, 0x40, 0x91, // add x1, PP, #8, lsl #12
+            0x21, 0x00, 0x41, 0xF9, // ldr x1, [x1, #0x200] (production options)
+        ),
+        patchOffset = 0xD156D8,
+        original = bytes(0x21, 0x00, 0x41, 0xF9),
+        replacement = bytes(0x21, 0xFC, 0x40, 0xF9), // ldr x1, [x1, #0x1f8] (development options)
+    ),
 )
 
 @Suppress("unused")
@@ -83,6 +112,10 @@ val unlockProPatch = patch(
 
         // Force readIsPremium() to always return true, unlocking all Pro widgets.
         ReadIsPremiumFingerprint.method.returnEarly(true)
+
+        // Do not pre-create the production [DEFAULT] FirebaseApp; let Flutter create it
+        // with the development project options patched into libapp.so below.
+        FirebaseInitProviderOnCreateFingerprint.method.returnEarly(false)
 
         // Force the Flutter/Dart SubscriptionService premium flag to stay true app-wide.
         val library = resourceFile(FLUTTER_LIBRARY)

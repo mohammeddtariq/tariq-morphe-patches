@@ -13,3 +13,18 @@ internal object ReadIsPremiumFingerprint : Fingerprint(
     returnType = "Z",
     parameters = listOf("Landroid/content/Context;"),
 )
+
+/**
+ * Pre-creates the `[DEFAULT]` FirebaseApp from the production `google-services`
+ * resources before Flutter starts.
+ *
+ * The patched APK cannot pass Play Integrity, so production Firestore rejects every
+ * request. Skipping this lets the Flutter code below initialize the default app with
+ * the development project options instead.
+ */
+internal object FirebaseInitProviderOnCreateFingerprint : Fingerprint(
+    definingClass = "Lcom/google/firebase/provider/FirebaseInitProvider;",
+    name = "onCreate",
+    returnType = "Z",
+    parameters = listOf(),
+)
