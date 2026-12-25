@@ -3,21 +3,30 @@
 [![Release](https://img.shields.io/github/v/release/mohammeddtariq/tariq-morphe-patches?include_prereleases&style=for-the-badge&label=release&color=00E5FF&labelColor=0D1117)](https://github.com/mohammeddtariq/tariq-morphe-patches/releases)
 [![Morphe](https://img.shields.io/badge/framework-Morphe-7C3AED?style=for-the-badge&labelColor=0D1117)](https://morphe.software)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3FB950?style=for-the-badge&labelColor=0D1117)](LICENSE)
-[![Apps](https://img.shields.io/badge/apps-3-FF7B72?style=for-the-badge&labelColor=0D1117)](#supported-apps)
+[![Apps](https://img.shields.io/badge/apps-5-FF7B72?style=for-the-badge&labelColor=0D1117)](#supported-apps)
 
 
 </div>
 
 ## `01` Overview
 
+**Tariq's Morphe Patches** is a small collection of Morphe patches that unlock Pro
+features and fix annoying issues in the apps I use every day.
+
+**Suggested title:** Tariq's Morphe Patches — Pro unlocks and everyday fixes
+
+Have an app or a patch you want to see here? App and patch requests are always welcome —
+just open an issue.
+
 ## `02` Supported apps
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | 1 | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
-| 2 | [**P1T**](PATCHES.md#p1t-comp1tapp) | 1 | `2.0.7` | [`com.p1t.app`](https://play.google.com/store/apps/details?id=com.p1t.app) |
-| 3 | [**Pitwall**](PATCHES.md#pitwall-compitwallf1app) | 1 | `2.0.48` | [`com.pitwallf1.app`](https://play.google.com/store/apps/details?id=com.pitwallf1.app) |
-| 4 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
+| 1 | [**MT Capsule**](PATCHES.md#mt-capsule-compryshedkomtisland) | <details><summary>1 patch</summary>Unlock Pro</details> | `20.5` | [`com.pryshedko.mtisland`](https://play.google.com/store/apps/details?id=com.pryshedko.mtisland) |
+| 2 | [**P1T**](PATCHES.md#p1t-comp1tapp) | <details><summary>1 patch</summary>Unlock Pro</details> | `2.0.7` | [`com.p1t.app`](https://play.google.com/store/apps/details?id=com.p1t.app) |
+| 3 | [**Pitwall**](PATCHES.md#pitwall-compitwallf1app) | <details><summary>1 patch</summary>Unlock Pro</details> | `2.0.48` | [`com.pitwallf1.app`](https://play.google.com/store/apps/details?id=com.pitwallf1.app) |
+| 4 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | <details><summary>1 patch</summary>Unlock Pro</details> | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
+| 5 | [**Volv**](PATCHES.md#volv-comvolvmediavolvapp) | <details><summary>2 patches</summary>Fix Notifications<br>Unlock Pro</details> | `3.9.32` | [`com.volvmedia.volvapp`](https://play.google.com/store/apps/details?id=com.volvmedia.volvapp) |
 <!-- PATCHES_END -->
 
 ## `03` Install
