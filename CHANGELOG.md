@@ -1,3 +1,9 @@
+## [1.0.0-dev.8](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **sensu:** refresh live overlay theme ([ac59857](https://github.com/mohammeddtariq/tariq-morphe-patches/commit/ac598574f171b761c8d5e5a168ee9297214e7fcf))
+
 ## [1.0.0-dev.7](https://github.com/mohammeddtariq/tariq-morphe-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-25)
 
 ### 🐛 Bug Fixes
